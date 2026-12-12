@@ -2,7 +2,7 @@
 
 **Effective Date:** December 12, 2026  
 **Last Updated:** December 12, 2026  
-**Developer:** Parv (`com.parv.pilldo`)
+**Developer:** Parv (`com.realparv.pilldo`)
 
 ---
 

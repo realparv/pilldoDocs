@@ -1,6 +1,6 @@
 # Google Play Data Safety & Permissions Guide
 
-This document summarizes **Pill Do's** (`com.parv.pilldo`) data handling and permissions for Google Play Console compliance.
+This document summarizes **Pill Do's** (`com.realparv.pilldo`) data handling and permissions for Google Play Console compliance.
 
 ---
 

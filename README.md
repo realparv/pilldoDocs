@@ -1,6 +1,6 @@
 # Pill Do — Documentation & Legal
 
-**Pill Do** (`com.parv.pilldo`) is an offline-first **Pill Reminder, Medicine Tracker & Health Companion** built with React Native, TypeScript, Expo Router, SQLite, and native Android Kotlin alarm modules.
+**Pill Do** (`com.realparv.pilldo`) is an offline-first **Pill Reminder, Medicine Tracker & Health Companion** built with React Native, TypeScript, Expo Router, SQLite, and native Android Kotlin alarm modules.
 
 This repository hosts the official **Privacy Policy**, **Terms of Service**, **Medical Disclaimer**, and **Google Play Data Safety** documentation for Pill Do.
 

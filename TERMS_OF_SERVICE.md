@@ -2,7 +2,7 @@
 
 **Effective Date:** December 12, 2026  
 **Last Updated:** December 12, 2026  
-**Developer:** Parv (`com.parv.pilldo`)
+**Developer:** Parv (`com.realparv.pilldo`)
 
 ---
 
@@ -41,7 +41,7 @@ Pill Do is a personal organization and tracking tool **only**. It does **not** p
 
 ## 6. Intellectual Property
 
-All trademarks, logos, design tokens, and source code associated with Pill Do (`com.parv.pilldo`) are the property of the developer (**Parv**), except where third-party open-source libraries or external content licenses apply.
+All trademarks, logos, design tokens, and source code associated with Pill Do (`com.realparv.pilldo`) are the property of the developer (**Parv**), except where third-party open-source libraries or external content licenses apply.
 
 ---
 
